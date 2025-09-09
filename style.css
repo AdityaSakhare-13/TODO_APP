@@ -1,0 +1,73 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #7AE2CF;
+}
+
+.add-task-container{
+    background-color: #06202B ;
+    padding: 20px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.task-input{
+    font-size: 24px;
+    margin: 0 20px;
+
+}
+
+.priority-select{
+    font-size: 24px;
+    margin: 0 20px;
+}
+
+.btn-add{
+    font-size: 24px;
+    background-color: #077A7D;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+
+}
+
+.app-heading{
+    text-align: center;
+    color:#F5EEDD ;
+}
+
+.task-card{
+    border: 1px solid #000;
+    margin: 10px;
+    padding: 10px;
+    position: relative;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.task-card-title{
+    font-size: 20px;
+    margin: 0px;
+}
+
+.task-card-priority{
+    position: absolute;
+    right: 40px;
+    top: 10px;
+    background-color: #077A7D;
+    width: 80px;
+    text-align: center;
+    border-radius: 20px;
+}
+
+.bin-icon{
+    height: 20px;
+    position: absolute;
+    right: 10px;
+    top: 9px;
+}
